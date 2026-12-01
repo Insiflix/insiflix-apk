@@ -13,10 +13,10 @@ android {
 
     defaultConfig {
         applicationId = "com.insiflix.apkcontainer"
-        minSdk = 26
+        minSdk = 25
         targetSdk = 36
-        versionCode = 6
-        versionName = "0.1.6"
+        versionCode = 7
+        versionName = "0.1.7"
         // Change the URL to your actual HTTPS streaming frontend.
         buildConfigField("String", "STREAM_URL", "\"https://insiflix.com/\"")
     }
